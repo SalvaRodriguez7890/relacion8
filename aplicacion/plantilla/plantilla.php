@@ -43,16 +43,15 @@ function inicioCabecera($titulo)
 
 function finCabecera()
 {
-    // Obtenemos los colores elegidos por el usuario (cookie) o los de por defecto.
-    // Se hace aquí porque finCabecera() la llaman TODAS las páginas: así el estilo se aplica en todas sin repetir código.
+
+    //saco los colores que puse o si es la primera vez lo de por defecto
     $colores = coloresActuales();
 ?>
-        <!-- Estilo personalizado. Va justo antes de </head>, DESPUÉS del <link> a base.css,
-             para que a igualdad de especificidad gane este (el último que se declara prevalece). -->
+        <!-- Creo el estilo personalizado -->
         <style>
             #documento {
-                background-color: <?php echo $colores["FONDO"]; ?>; /* Fondo elegido. Seguro de imprimir: viene de nuestra constante, no del usuario. */
-                color: <?php echo $colores["TEXTO"]; ?>;            /* Color de primer plano (texto) elegido. */
+                background-color: <?php echo $colores["FONDO"]; ?>; /* Le meto el fondo elegido */
+                color: <?php echo $colores["TEXTO"]; ?>;            /* y el color */
             }
 
         </style>

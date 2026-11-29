@@ -1,9 +1,8 @@
 <?php
 
-// Cargo la cabecera.php con las constantes de los colores y las funciones de guardarCookie() y coloresActuales().
 include_once(dirname(__FILE__) . "/../../cabecera.php");
 
-// ---------------------------- CONTROLADOR ----------------------------
+// CONTROLADOR
 
 
 
@@ -55,7 +54,7 @@ $barraUbi = [
     ["TEXTO" => "Ver Textos"]   
 ];
 
-// ---------------------------- DIBUJO DE LA PÁGINA ----------------------------
+// DIBUJO DE LA PÁGINA
 inicioCabecera("Ver Textos");  
 cabecera();                              
 finCabecera();                           
@@ -63,7 +62,7 @@ inicioCuerpo("Ver Textos", $barraUbi);
 cuerpo($errores, $textos);       
 finCuerpo();
 
-// ---------------------------- VISTA ----------------------------
+// VISTA
 
 function cabecera() {}
 

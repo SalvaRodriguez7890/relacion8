@@ -2,7 +2,7 @@
 // Cargo la cabecera.php con las constatnes de los colores y las funciones de guardarCookie() y coloresActuales().
 include_once(dirname(__FILE__) . "/../../cabecera.php");
 
-// ---------------------------- CONTROLADOR ----------------------------
+// CONTROLADOR
 
 //priemro miro si ya hay algun usuario registrado
 //msi no hay usuario le mando al login
@@ -42,9 +42,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         guardarCookie("colorFondo", $fondo);
         guardarCookie("colorTexto", $texto);
 
-        // setcookie() solo afecta a la SIGUIENTE petición: en esta, $_COOKIE sigue teniendo el valor viejo.
-        // Como el enunciado quiere que esta misma página ya se vea con los nuevos colores,
-        // actualizamos $_COOKIE a mano para que coloresActuales() lea los valores nuevos.
+
+        //se actualizan los valores de la cookie a mano, asi la funcion de COloresActuales() lee los valores
+        //nuevos y así también se cambia el color a esta misma pagina
         $_COOKIE["colorFondo"] = $fondo;
         $_COOKIE["colorTexto"] = $texto;
 
@@ -64,7 +64,7 @@ $barraUbi = [
     ["TEXTO" => "Colores"]   
 ];
 
-// ---------------------------- DIBUJO DE LA PÁGINA ----------------------------
+// DIBUJO DE LA PÁGINA
 inicioCabecera("PERSONALIZAR COLORES");  
 cabecera();                              
 finCabecera();                           
@@ -72,7 +72,7 @@ inicioCuerpo("Personalizar colores", $barraUbi);
 cuerpo($colores, $mensaje, $error);       
 finCuerpo();
 
-// ---------------------------- VISTA ----------------------------
+// VISTA
 
 function cabecera() {}
 

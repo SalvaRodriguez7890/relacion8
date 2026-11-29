@@ -276,9 +276,9 @@
                //para comprobar si existe el usuario
                 //esta funcion si no existe el usuario defueve false, pues uso eso para saberlo
                 if ($this->getCodUsuario($nick) === false) {
-                    return false;   // No lo ha encontrado: el usuario NO existe.
+                    return false;   // Si no lo encuentra no existe, falso
                 } else {
-                    return true;    // Ha devuelto un código: el usuario SÍ existe.
+                    return true;    // Si devuevle el codigo, esxiste pues true.
                 }
 
         }

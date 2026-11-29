@@ -79,10 +79,10 @@ const FONDO_POR_DEFECTO = "Blanco";
 const  TEXTO_POR_DEFECTO = "Negro";  
 
 // Duración de las cookies le meto 30 días en segundos (60 s * 60 min * 24 h * 30 días).
-// Si no le metemos duración la cookie se borra al cerrar el navegador y queremos que se guarde
+// Si no se le mete duración la cooki se borra al cerrar el navegador y queremos que se guarde
 define("DURACION_COOKIE", 60 * 60 * 24 * 30);
 
-// Creo aquí una una funcion para crear cookies a la que le pasamos el nombre y el valor, así le meto siempre el mismo tiempo y mismos parametros
+// Creo aquí una una funcion para crear cookis a la que le pasamos el nombre y el valor, así le meto siempre el mismo tiempo y mismos parametros
 // La centralizo aquí para no repetir las opciones en el contador y en el personalizador.
 function guardarCookie(string $nombre, string $valor): void
 {
@@ -94,7 +94,7 @@ function guardarCookie(string $nombre, string $valor): void
 }
 
 // Devuelve los colores que hay que aplicar (los de la cookie o, si no hay/son inválidos, los de por defecto).
-// Es una función porque la necesitan la plantilla (para pintar el <style>) y personalizar.php (para preseleccionar los combos).
+//Funcion que luego se usa en la plantilla para aplciar los colores
 function coloresActuales(): array
 {
     $fondo = $_COOKIE["colorFondo"] ?? FONDO_POR_DEFECTO;  //Si no se a creado o no existe la cookie le meto el fondo por defecto que metimos en la variable

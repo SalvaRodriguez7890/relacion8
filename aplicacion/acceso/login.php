@@ -1,8 +1,7 @@
 <?php
-// Cargo la cabecera.php con las constatnes de los colores y las funciones de guardarCookie() y coloresActuales().
 include_once(dirname(__FILE__) . "/../../cabecera.php");
 
-// ---------------------------- CONTROLADOR ----------------------------
+//CONTROLADOR
 
 //Barra de ubi
 $barraUbi = [
@@ -71,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 }
 
 
-// ---------------------------- DIBUJO DE LA PÁGINA ----------------------------
+//DIBUJO DE LA PÁGINA 
 inicioCabecera("LOGIN");   
 cabecera();                       
 finCabecera();                   
@@ -79,7 +78,7 @@ inicioCuerpo("Login", $barraUbi);
 cuerpo($errores);               
 finCuerpo();                      
 
-// ---------------------------- VISTA ----------------------------
+// VISTA
 //funcion cabecera
 function cabecera() {
 }
