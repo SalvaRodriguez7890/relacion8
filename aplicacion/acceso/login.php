@@ -14,9 +14,9 @@ $errores = [];
 
 
 //priemro miro si ya hay algun usuario registrado
-//me salgo si lo hay
+//me salgo si lo hay y lo mando al index pero al de personalizar
 if($acceso->hayUsuario()){
-    header("Location: /index.php");//redirigo al index
+    header("Location: /aplicacion/personalizar/index.php");//redirigo al index
     exit;
 }
 
@@ -57,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $acceso->registrarUsuario(mb_strtolower($usuario), $nombreUsu, $permisos);
 
             //hago el header
-            header("Location: /index.php");
+            header("Location: /aplicacion/personalizar/index.php");
             exit;
 
         }
@@ -85,7 +85,7 @@ function cabecera() {
 }
 
 //Funcion cuerpo
-function cuerpo($errores)
+function cuerpo(array $errores)
 {
 if(count($errores)!=0){
 

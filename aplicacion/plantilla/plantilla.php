@@ -85,7 +85,8 @@ function inicioCuerpo(string $cabecera, array $ubicacion = [])
                     <a href="/aplicacion/personalizar/index.php">Personalizar - Inicio</a>
                     <a href="/aplicacion/personalizar/personalizar.php">Personalizar - Colores</a>
                     <a href="/aplicacion/texto/verTextos.php">Ver Textos</a>
-                
+                    
+    
             </nav>
             <header>
                 <h1 id="titulo"><?php echo $cabecera;?></h1>

@@ -5,6 +5,17 @@ include_once(dirname(__FILE__) . "/../../cabecera.php");
 
 // ---------------------------- CONTROLADOR ----------------------------
 
+
+
+//priemro miro si ya hay algun usuario registrado
+//msi no hay usuario le mando al login
+if(!$acceso->hayUsuario()){
+    header("Location: /aplicacion/acceso/login.php");//redirigo al login
+    exit;
+}
+
+
+
 // Inicializo el array textos
 $textos = $_SESSION["textos"] ?? [];
 
@@ -59,6 +70,13 @@ function cabecera() {}
 // Función cuerpo
 function cuerpo(array $errores, array $textos)
 {
+ ?>
+ <hr>
+            <div id="divCerrarSesion">
+                        <a href="/aplicacion/acceso/loggout.php" class="boton">Cerrar Sesión</a>
+            </div>
+<?php
+
     // Primero compruebo que no existan errores
     if (count($errores) != 0) { 
         foreach ($errores as $er) {
@@ -71,7 +89,7 @@ function cuerpo(array $errores, array $textos)
     <br>
     
     <form method="post" action="">
-        <!-- CORREGIDO: Se cambia el id para evitar duplicados -->
+        
         <label for="campo_texto">Ingresa Texto</label>
         <input type="text" name="texto" id="campo_texto">
         <input type="submit" name="registrar" value="Registrar">

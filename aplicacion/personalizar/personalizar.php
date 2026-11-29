@@ -4,6 +4,14 @@ include_once(dirname(__FILE__) . "/../../cabecera.php");
 
 // ---------------------------- CONTROLADOR ----------------------------
 
+//priemro miro si ya hay algun usuario registrado
+//msi no hay usuario le mando al login
+if(!$acceso->hayUsuario()){
+    header("Location: /aplicacion/acceso/login.php");//redirigo al login
+    exit;
+}
+
+
 $mensaje = "";   // Mensaje para la confirmación de que todo se ha hecho bien
 $error   =  [];   // Array donde meto los erroes posibles
 
@@ -73,6 +81,12 @@ function cuerpo(array $colores, string $mensaje, array $error)
 {
     //Lo primero compruebo que no existan errores, si existen los imprimo y si no existen no pasa nada
 ?>
+<hr>
+            <div id="divCerrarSesion">
+                        <a href="/aplicacion/acceso/loggout.php" class="boton">Cerrar Sesión</a>
+            </div>
+
+
     <h2>Personalizar colores</h2>
 
     

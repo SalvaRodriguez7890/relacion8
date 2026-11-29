@@ -27,7 +27,8 @@ spl_autoload_register(function ($clase){
 });
 include(RUTABASE."/aplicacion/plantilla/plantilla.php");
 
-
+//ruta del boton cerrar sesion
+$rutaLogOut = "/aplciacion/acceso/loggout.php";
 
 //Le meto el archivo de la clase RegistroTexto
 require_once(RUTABASE . "/aplicacion/clases/RegistroTexto.php");
