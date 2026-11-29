@@ -82,10 +82,6 @@ function inicioCuerpo(string $cabecera, array $ubicacion = [])
             </div>
              <nav id="navegacion">
                
-                    <a href="index.php">RECARGAR-PAGINA</a>
-                    <a href="/aplicacion/principal/index.php">Index Relacion 8</a>
-                    <a href="/aplicacion/principal/pruebas.php">Pruebas Relacion 8</a>
-                    <!-- Opciones nuevas del menú principal (enunciado). Rutas absolutas desde la raíz para que funcionen desde cualquier carpeta. -->
                     <a href="/aplicacion/personalizar/index.php">Personalizar - Inicio</a>
                     <a href="/aplicacion/personalizar/personalizar.php">Personalizar - Colores</a>
                     <a href="/aplicacion/texto/verTextos.php">Ver Textos</a>

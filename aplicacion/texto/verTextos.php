@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     $texto = trim($_POST["texto"] ?? "");
 
-    // CORREGIDO: "registrar" en minúscula para coincidir con el name del input HTML
+    //Compreubo que se pulse registrar
     if (isset($_POST["registrar"])) {
         // Compruebo que no esté vacío
         if ($texto == "") {
