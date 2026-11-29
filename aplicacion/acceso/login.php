@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             //al acceso lemeto el uusario en minuscula y la el nombre y permisos
             $acceso->registrarUsuario(mb_strtolower($usuario), $nombreUsu, $permisos);
 
-            //hago el header
+            //hago el header y lo mando a personalizar / index porque inicio sesion
             header("Location: /aplicacion/personalizar/index.php");
             exit;
 
